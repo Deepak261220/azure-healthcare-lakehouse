@@ -1,0 +1,201 @@
+admission_id,patient_id,admission_date,discharge_date,age,gender,diagnosis_code,diagnosis,department,hospital,length_of_stay_days,total_cost,readmitted_30d,payer
+ADM000001,PAT00095,2025-01-13,2025-01-17,40,Male,E11,Type 2 Diabetes,Endocrinology,Lakeside Clinic,4,10551.51,True,Medicare
+ADM000002,PAT00070,2025-04-30,2025-05-04,54,Female,K35,Appendicitis,General Surgery,North Medical Center,4,11836.05,False,Private Insurance
+ADM000003,PAT00044,2025-03-23,2025-03-27,37,Male,I10,Hypertension,Cardiology,City General,4,18311.96,False,Private Insurance
+ADM000004,PAT00049,2025-11-06,2025-11-10,60,Male,I50,Heart Failure,Cardiology,Riverbend Hospital,4,17619.81,False,Private Insurance
+ADM000005,PAT00030,2025-12-27,2026-01-04,67,Male,K35,Appendicitis,General Surgery,Lakeside Clinic,8,19218.08,False,Private Insurance
+ADM000006,PAT00010,2025-07-09,2025-07-11,78,Male,J18,Pneumonia,Pulmonology,North Medical Center,2,11190.01,False,Self Pay
+ADM000007,PAT00008,2025-11-24,2025-11-28,41,Male,M17,Knee Osteoarthritis,Orthopedics,City General,4,20474.33,False,Self Pay
+ADM000008,PAT00084,2025-02-03,2025-02-09,95,Female,M17,Knee Osteoarthritis,Orthopedics,Lakeside Clinic,6,23935.92,False,Self Pay
+ADM000009,PAT00055,2025-05-16,2025-05-24,80,Female,J18,Pneumonia,Pulmonology,Riverbend Hospital,8,17243.48,False,Medicaid
+ADM000010,PAT00088,2025-02-16,2025-02-21,15,Female,S72,Hip Fracture,Orthopedics,City General,5,19431.33,False,Self Pay
+ADM000011,PAT00069,2025-10-11,2025-10-16,52,Female,M17,Knee Osteoarthritis,Orthopedics,Riverbend Hospital,5,22746.31,True,Self Pay
+ADM000012,PAT00098,2025-08-21,2025-08-30,55,Male,J18,Pneumonia,Pulmonology,City General,9,20025.48,False,Private Insurance
+ADM000013,PAT00001,2025-03-20,2025-03-23,63,Female,K35,Appendicitis,General Surgery,Lakeside Clinic,3,13433.27,True,Private Insurance
+ADM000014,PAT00063,2025-05-03,2025-05-13,69,Male,M17,Knee Osteoarthritis,Orthopedics,North Medical Center,10,29246.9,False,Self Pay
+ADM000015,PAT00097,2025-05-16,2025-05-17,50,Male,J18,Pneumonia,Pulmonology,Riverbend Hospital,1,10729.32,False,Private Insurance
+ADM000016,PAT00071,2025-09-22,2025-09-24,59,Male,S72,Hip Fracture,Orthopedics,North Medical Center,2,16844.51,True,Medicare
+ADM000017,PAT00086,2025-02-04,2025-02-13,32,Female,K35,Appendicitis,General Surgery,North Medical Center,9,13886.18,False,Self Pay
+ADM000018,PAT00055,2025-08-31,2025-09-05,42,Female,K35,Appendicitis,General Surgery,Lakeside Clinic,5,11749.83,False,Medicare
+ADM000019,PAT00025,2025-02-01,2025-02-03,65,Female,E11,Type 2 Diabetes,Endocrinology,North Medical Center,2,10575.99,False,Private Insurance
+ADM000020,PAT00013,2025-05-08,2025-05-13,49,Male,S72,Hip Fracture,Orthopedics,City General,5,23444.02,False,Medicaid
+ADM000021,PAT00049,2025-07-28,2025-07-30,56,Male,J18,Pneumonia,Pulmonology,Lakeside Clinic,2,9458.94,False,Self Pay
+ADM000022,PAT00063,2025-08-05,2025-08-08,24,Male,M17,Knee Osteoarthritis,Orthopedics,North Medical Center,3,20503.81,False,Medicare
+ADM000023,PAT00021,2025-06-10,2025-06-18,64,Male,I10,Hypertension,Cardiology,City General,8,23223.68,False,Medicare
+ADM000024,PAT00075,2025-12-12,2025-12-18,39,Male,E11,Type 2 Diabetes,Endocrinology,City General,6,16759.01,False,Private Insurance
+ADM000025,PAT00083,2025-04-15,2025-04-18,39,Female,M17,Knee Osteoarthritis,Orthopedics,Lakeside Clinic,3,18199.23,False,Medicare
+ADM000026,PAT00065,2025-08-23,2025-08-25,37,Female,I10,Hypertension,Cardiology,North Medical Center,2,15935.24,False,Medicare
+ADM000027,PAT00084,2025-07-09,2025-07-13,75,Male,K35,Appendicitis,General Surgery,Riverbend Hospital,4,12243.33,False,Medicare
+ADM000028,PAT00078,2025-05-16,2025-05-22,61,Male,J18,Pneumonia,Pulmonology,Riverbend Hospital,6,14300.17,False,Private Insurance
+ADM000029,PAT00036,2025-05-09,2025-05-18,33,Male,S72,Hip Fracture,Orthopedics,City General,9,22411.7,False,Medicaid
+ADM000030,PAT00010,2025-03-24,2025-03-28,29,Male,M17,Knee Osteoarthritis,Orthopedics,City General,4,19287.94,False,Medicaid
+ADM000031,PAT00006,2025-03-07,2025-03-14,59,Female,N39,Urinary Tract Infection,Nephrology,North Medical Center,7,18869.69,False,Medicare
+ADM000032,PAT00031,2025-10-14,2025-10-21,41,Male,I50,Heart Failure,Cardiology,North Medical Center,7,21484.81,False,Medicare
+ADM000033,PAT00032,2025-06-20,2025-06-25,34,Female,J18,Pneumonia,Pulmonology,North Medical Center,5,14649.74,False,Medicare
+ADM000034,PAT00040,2025-01-20,2025-01-26,43,Male,N39,Urinary Tract Infection,Nephrology,North Medical Center,6,15940.22,True,Medicaid
+ADM000035,PAT00066,2025-06-18,2025-06-22,62,Female,N39,Urinary Tract Infection,Nephrology,Riverbend Hospital,4,13076.94,False,Medicare
+ADM000036,PAT00045,2025-04-02,2025-04-03,27,Female,M17,Knee Osteoarthritis,Orthopedics,Lakeside Clinic,1,17323.75,False,Medicare
+ADM000037,PAT00069,2025-10-23,2025-10-28,60,Male,N39,Urinary Tract Infection,Nephrology,Riverbend Hospital,5,13284.07,False,Private Insurance
+ADM000038,PAT00053,2025-12-06,2025-12-13,28,Female,I50,Heart Failure,Cardiology,Lakeside Clinic,7,20000.37,False,Medicaid
+ADM000039,PAT00073,2025-08-04,2025-08-07,38,Female,K35,Appendicitis,General Surgery,Lakeside Clinic,3,11443.58,False,Medicare
+ADM000040,PAT00057,2025-05-27,2025-06-02,89,Female,M17,Knee Osteoarthritis,Orthopedics,North Medical Center,6,22656.47,False,Medicaid
+ADM000041,PAT00097,2025-05-26,2025-05-27,52,Male,E11,Type 2 Diabetes,Endocrinology,Riverbend Hospital,1,10005.0,False,Medicaid
+ADM000042,PAT00059,2025-01-13,2025-01-26,71,Female,J18,Pneumonia,Pulmonology,North Medical Center,13,23194.23,False,Self Pay
+ADM000043,PAT00099,2025-07-24,2025-07-29,84,Male,S72,Hip Fracture,Orthopedics,Lakeside Clinic,5,20024.11,False,Self Pay
+ADM000044,PAT00086,2025-10-13,2025-10-18,93,Female,I10,Hypertension,Cardiology,Lakeside Clinic,5,19928.68,False,Self Pay
+ADM000045,PAT00082,2025-03-23,2025-03-27,32,Female,S72,Hip Fracture,Orthopedics,Lakeside Clinic,4,19223.89,False,Private Insurance
+ADM000046,PAT00011,2025-02-09,2025-02-13,40,Male,S72,Hip Fracture,Orthopedics,North Medical Center,4,20760.77,False,Medicaid
+ADM000047,PAT00054,2025-02-02,2025-02-04,64,Female,K35,Appendicitis,General Surgery,City General,2,9570.01,False,Self Pay
+ADM000048,PAT00054,2025-01-04,2025-01-11,49,Male,S72,Hip Fracture,Orthopedics,Lakeside Clinic,7,23667.21,False,Self Pay
+ADM000049,PAT00060,2025-01-15,2025-01-16,74,Male,S72,Hip Fracture,Orthopedics,City General,1,18186.88,False,Medicare
+ADM000050,PAT00042,2025-11-26,2025-11-27,72,Male,E11,Type 2 Diabetes,Endocrinology,Lakeside Clinic,1,8765.7,False,Self Pay
+ADM000051,PAT00045,2025-08-04,2025-08-08,63,Male,M17,Knee Osteoarthritis,Orthopedics,City General,4,19040.86,False,Medicare
+ADM000052,PAT00086,2025-05-07,2025-05-12,58,Male,I10,Hypertension,Cardiology,North Medical Center,5,17361.97,False,Private Insurance
+ADM000053,PAT00021,2025-03-27,2025-03-28,23,Female,I50,Heart Failure,Cardiology,City General,1,16230.27,False,Private Insurance
+ADM000054,PAT00032,2025-07-23,2025-07-29,50,Male,N39,Urinary Tract Infection,Nephrology,Riverbend Hospital,6,15603.21,False,Medicare
+ADM000055,PAT00002,2025-06-27,2025-06-28,48,Female,I10,Hypertension,Cardiology,Lakeside Clinic,1,15450.25,True,Private Insurance
+ADM000056,PAT00079,2025-12-29,2026-01-04,65,Female,S72,Hip Fracture,Orthopedics,Lakeside Clinic,6,22905.3,False,Private Insurance
+ADM000057,PAT00060,2025-05-06,2025-05-11,47,Female,I50,Heart Failure,Cardiology,Riverbend Hospital,5,20514.25,True,Private Insurance
+ADM000058,PAT00090,2025-09-07,2025-09-13,89,Female,J18,Pneumonia,Pulmonology,City General,6,14494.27,False,Medicaid
+ADM000059,PAT00083,2025-05-04,2025-05-08,32,Female,E11,Type 2 Diabetes,Endocrinology,Lakeside Clinic,4,13707.35,False,Medicare
+ADM000060,PAT00071,2025-04-24,2025-04-27,63,Female,M17,Knee Osteoarthritis,Orthopedics,Lakeside Clinic,3,19631.54,False,Private Insurance
+ADM000061,PAT00041,2025-12-26,2025-12-28,59,Male,I50,Heart Failure,Cardiology,North Medical Center,2,16511.43,False,Self Pay
+ADM000062,PAT00025,2025-10-29,2025-11-06,51,Female,M17,Knee Osteoarthritis,Orthopedics,North Medical Center,8,22312.24,False,Private Insurance
+ADM000063,PAT00090,2025-12-29,2025-12-31,51,Male,I10,Hypertension,Cardiology,Lakeside Clinic,2,17365.59,True,Medicare
+ADM000064,PAT00062,2025-08-29,2025-08-31,57,Male,M17,Knee Osteoarthritis,Orthopedics,City General,2,18749.75,False,Medicare
+ADM000065,PAT00016,2025-03-19,2025-03-26,75,Female,I10,Hypertension,Cardiology,North Medical Center,7,21389.32,False,Self Pay
+ADM000066,PAT00008,2025-08-15,2025-08-18,80,Male,S72,Hip Fracture,Orthopedics,North Medical Center,3,19466.45,False,Private Insurance
+ADM000067,PAT00089,2025-03-22,2025-03-27,80,Female,E11,Type 2 Diabetes,Endocrinology,Riverbend Hospital,5,11943.17,True,Private Insurance
+ADM000068,PAT00081,2025-12-26,2025-12-31,49,Male,M17,Knee Osteoarthritis,Orthopedics,Lakeside Clinic,5,19962.8,True,Medicaid
+ADM000069,PAT00096,2025-05-17,2025-05-22,48,Female,J18,Pneumonia,Pulmonology,Lakeside Clinic,5,11778.91,False,Private Insurance
+ADM000070,PAT00056,2025-05-20,2025-05-21,54,Female,N39,Urinary Tract Infection,Nephrology,Riverbend Hospital,1,8244.08,True,Medicaid
+ADM000071,PAT00067,2025-12-11,2025-12-17,31,Female,I10,Hypertension,Cardiology,Riverbend Hospital,6,21113.3,False,Self Pay
+ADM000072,PAT00021,2025-02-16,2025-02-17,58,Female,S72,Hip Fracture,Orthopedics,Lakeside Clinic,1,16566.05,False,Private Insurance
+ADM000073,PAT00099,2025-10-09,2025-10-15,56,Female,N39,Urinary Tract Infection,Nephrology,City General,6,12543.36,False,Self Pay
+ADM000074,PAT00098,2025-01-28,2025-02-03,72,Male,N39,Urinary Tract Infection,Nephrology,North Medical Center,6,15981.74,False,Medicaid
+ADM000075,PAT00031,2025-08-13,2025-08-20,39,Male,M17,Knee Osteoarthritis,Orthopedics,Riverbend Hospital,7,21121.71,False,Self Pay
+ADM000076,PAT00020,2025-04-26,2025-05-07,52,Female,E11,Type 2 Diabetes,Endocrinology,Riverbend Hospital,11,18395.67,False,Private Insurance
+ADM000077,PAT00077,2025-09-05,2025-09-12,53,Male,N39,Urinary Tract Infection,Nephrology,City General,7,15554.26,False,Self Pay
+ADM000078,PAT00075,2025-09-17,2025-09-21,56,Female,I50,Heart Failure,Cardiology,North Medical Center,4,19898.31,False,Self Pay
+ADM000079,PAT00025,2025-06-20,2025-06-21,46,Male,I50,Heart Failure,Cardiology,Lakeside Clinic,1,15107.83,False,Self Pay
+ADM000080,PAT00085,2025-06-12,2025-06-16,23,Male,I10,Hypertension,Cardiology,Lakeside Clinic,4,19268.67,False,Medicaid
+ADM000081,PAT00093,2025-02-21,2025-02-28,39,Male,I50,Heart Failure,Cardiology,Lakeside Clinic,7,21559.18,False,Medicaid
+ADM000082,PAT00011,2025-08-29,2025-09-03,39,Female,E11,Type 2 Diabetes,Endocrinology,Lakeside Clinic,5,13788.0,False,Self Pay
+ADM000083,PAT00096,2025-11-13,2025-11-21,66,Male,I10,Hypertension,Cardiology,Lakeside Clinic,8,26188.8,False,Medicare
+ADM000084,PAT00038,2025-03-27,2025-03-29,14,Female,S72,Hip Fracture,Orthopedics,Riverbend Hospital,2,18365.87,False,Medicaid
+ADM000085,PAT00049,2025-10-17,2025-10-21,43,Male,N39,Urinary Tract Infection,Nephrology,Lakeside Clinic,4,11679.21,False,Medicaid
+ADM000086,PAT00060,2025-08-25,2025-08-27,38,Female,K35,Appendicitis,General Surgery,North Medical Center,2,11564.76,True,Private Insurance
+ADM000087,PAT00050,2025-11-24,2025-12-03,47,Female,M17,Knee Osteoarthritis,Orthopedics,City General,9,24793.46,False,Private Insurance
+ADM000088,PAT00073,2025-12-25,2025-12-27,95,Male,M17,Knee Osteoarthritis,Orthopedics,Lakeside Clinic,2,18302.13,False,Private Insurance
+ADM000089,PAT00097,2025-11-07,2025-11-12,41,Male,K35,Appendicitis,General Surgery,City General,5,11761.78,False,Medicare
+ADM000090,PAT00042,2025-08-14,2025-08-21,58,Female,M17,Knee Osteoarthritis,Orthopedics,North Medical Center,7,22255.16,False,Private Insurance
+ADM000091,PAT00096,2025-03-26,2025-03-30,92,Female,M17,Knee Osteoarthritis,Orthopedics,City General,4,21054.89,False,Medicare
+ADM000092,PAT00072,2025-04-26,2025-05-04,30,Female,J18,Pneumonia,Pulmonology,City General,8,20506.17,False,Medicare
+ADM000093,PAT00049,2025-10-02,2025-10-09,68,Female,M17,Knee Osteoarthritis,Orthopedics,City General,7,24418.79,False,Self Pay
+ADM000094,PAT00009,2025-11-14,2025-11-21,37,Female,I10,Hypertension,Cardiology,Riverbend Hospital,7,23268.17,False,Medicare
+ADM000095,PAT00069,2025-01-24,2025-01-31,49,Male,J18,Pneumonia,Pulmonology,Lakeside Clinic,7,14653.08,False,Self Pay
+ADM000096,PAT00036,2025-08-01,2025-08-02,23,Male,J18,Pneumonia,Pulmonology,Riverbend Hospital,1,10470.63,False,Self Pay
+ADM000097,PAT00046,2025-07-05,2025-07-13,72,Male,K35,Appendicitis,General Surgery,Lakeside Clinic,8,17740.27,False,Medicare
+ADM000098,PAT00043,2025-02-16,2025-02-18,30,Male,S72,Hip Fracture,Orthopedics,North Medical Center,2,17698.15,False,Medicaid
+ADM000099,PAT00019,2025-10-11,2025-10-16,68,Male,E11,Type 2 Diabetes,Endocrinology,Riverbend Hospital,5,14635.9,False,Medicaid
+ADM000100,PAT00002,2025-10-04,2025-10-08,67,Female,J18,Pneumonia,Pulmonology,North Medical Center,4,12066.94,False,Medicare
+ADM000101,PAT00061,2025-05-16,2025-05-25,65,Female,J18,Pneumonia,Pulmonology,Riverbend Hospital,9,18179.15,False,Medicare
+ADM000102,PAT00085,2025-09-15,2025-09-20,82,Female,S72,Hip Fracture,Orthopedics,Lakeside Clinic,5,23226.48,False,Medicare
+ADM000103,PAT00057,2025-09-03,2025-09-09,37,Male,I10,Hypertension,Cardiology,City General,6,19043.02,False,Medicaid
+ADM000104,PAT00077,2025-03-06,2025-03-10,82,Female,E11,Type 2 Diabetes,Endocrinology,Lakeside Clinic,4,12305.11,False,Self Pay
+ADM000105,PAT00028,2025-12-26,2026-01-03,74,Female,E11,Type 2 Diabetes,Endocrinology,Lakeside Clinic,8,19019.99,False,Self Pay
+ADM000106,PAT00033,2025-08-21,2025-08-22,74,Female,I50,Heart Failure,Cardiology,North Medical Center,1,14975.09,False,Self Pay
+ADM000107,PAT00017,2025-02-16,2025-02-21,47,Male,E11,Type 2 Diabetes,Endocrinology,Riverbend Hospital,5,12363.85,False,Self Pay
+ADM000108,PAT00037,2025-12-07,2025-12-14,47,Female,I50,Heart Failure,Cardiology,Riverbend Hospital,7,22931.62,True,Medicaid
+ADM000109,PAT00015,2025-12-03,2025-12-04,59,Female,J18,Pneumonia,Pulmonology,North Medical Center,1,9492.62,False,Medicare
+ADM000110,PAT00001,2025-01-15,2025-01-21,83,Male,M17,Knee Osteoarthritis,Orthopedics,North Medical Center,6,21262.78,False,Self Pay
+ADM000111,PAT00049,2025-03-14,2025-03-18,1,Female,E11,Type 2 Diabetes,Endocrinology,Lakeside Clinic,4,11254.59,False,Private Insurance
+ADM000112,PAT00021,2025-06-16,2025-06-21,29,Male,M17,Knee Osteoarthritis,Orthopedics,City General,5,18945.05,False,Self Pay
+ADM000113,PAT00056,2025-11-07,2025-11-09,60,Male,S72,Hip Fracture,Orthopedics,Riverbend Hospital,2,18135.54,False,Self Pay
+ADM000114,PAT00028,2025-01-24,2025-01-30,95,Male,M17,Knee Osteoarthritis,Orthopedics,Riverbend Hospital,6,19771.8,False,Medicare
+ADM000115,PAT00065,2025-09-12,2025-09-16,42,Female,I10,Hypertension,Cardiology,City General,4,18524.01,False,Medicare
+ADM000116,PAT00052,2025-01-10,2025-01-13,57,Female,N39,Urinary Tract Infection,Nephrology,Riverbend Hospital,3,10909.91,True,Medicare
+ADM000117,PAT00012,2025-03-29,2025-04-04,28,Female,I50,Heart Failure,Cardiology,City General,6,22933.26,False,Self Pay
+ADM000118,PAT00010,2025-07-22,2025-07-30,30,Male,E11,Type 2 Diabetes,Endocrinology,North Medical Center,8,15276.3,False,Private Insurance
+ADM000119,PAT00078,2025-11-27,2025-12-02,41,Male,I50,Heart Failure,Cardiology,City General,5,17480.32,False,Self Pay
+ADM000120,PAT00082,2025-10-16,2025-10-21,33,Female,S72,Hip Fracture,Orthopedics,Riverbend Hospital,5,23325.6,False,Medicare
+ADM000121,PAT00010,2025-08-15,2025-08-16,28,Female,S72,Hip Fracture,Orthopedics,Lakeside Clinic,1,17277.02,False,Medicare
+ADM000122,PAT00065,2025-05-27,2025-06-06,73,Female,I50,Heart Failure,Cardiology,Lakeside Clinic,10,27572.36,False,Medicare
+ADM000123,PAT00008,2025-10-20,2025-10-23,40,Female,S72,Hip Fracture,Orthopedics,City General,3,18743.23,False,Private Insurance
+ADM000124,PAT00068,2025-09-16,2025-09-20,50,Male,E11,Type 2 Diabetes,Endocrinology,Riverbend Hospital,4,14146.36,False,Private Insurance
+ADM000125,PAT00043,2025-07-29,2025-08-03,25,Male,N39,Urinary Tract Infection,Nephrology,Riverbend Hospital,5,11971.24,True,Self Pay
+ADM000126,PAT00043,2025-05-10,2025-05-14,26,Male,M17,Knee Osteoarthritis,Orthopedics,North Medical Center,4,22546.86,False,Private Insurance
+ADM000127,PAT00043,2025-03-08,2025-03-09,28,Male,N39,Urinary Tract Infection,Nephrology,City General,1,9101.02,False,Self Pay
+ADM000128,PAT00063,2025-01-10,2025-01-13,64,Male,I50,Heart Failure,Cardiology,North Medical Center,3,17709.4,False,Medicaid
+ADM000129,PAT00068,2025-06-01,2025-06-06,47,Male,E11,Type 2 Diabetes,Endocrinology,Riverbend Hospital,5,15253.74,False,Medicaid
+ADM000130,PAT00022,2025-03-20,2025-03-27,87,Female,N39,Urinary Tract Infection,Nephrology,City General,7,17636.24,False,Medicaid
+ADM000131,PAT00040,2025-11-09,2025-11-12,87,Female,S72,Hip Fracture,Orthopedics,North Medical Center,3,19445.45,False,Self Pay
+ADM000132,PAT00026,2025-05-25,2025-05-30,31,Male,S72,Hip Fracture,Orthopedics,Riverbend Hospital,5,20498.76,True,Self Pay
+ADM000133,PAT00011,2025-10-11,2025-10-20,42,Male,I50,Heart Failure,Cardiology,Riverbend Hospital,9,22863.9,False,Medicaid
+ADM000134,PAT00004,2025-02-16,2025-02-23,50,Female,N39,Urinary Tract Infection,Nephrology,City General,7,14925.49,False,Private Insurance
+ADM000135,PAT00092,2025-07-17,2025-07-24,54,Female,K35,Appendicitis,General Surgery,North Medical Center,7,13719.5,False,Private Insurance
+ADM000136,PAT00011,2025-12-23,2025-12-30,25,Male,S72,Hip Fracture,Orthopedics,Riverbend Hospital,7,23557.71,False,Medicaid
+ADM000137,PAT00082,2025-02-26,2025-03-03,40,Female,N39,Urinary Tract Infection,Nephrology,City General,5,11464.27,True,Self Pay
+ADM000138,PAT00079,2025-11-20,2025-11-22,53,Female,I10,Hypertension,Cardiology,North Medical Center,2,15788.2,False,Medicaid
+ADM000139,PAT00065,2025-09-26,2025-10-02,53,Male,E11,Type 2 Diabetes,Endocrinology,Lakeside Clinic,6,14639.74,False,Medicare
+ADM000140,PAT00094,2025-07-11,2025-07-15,58,Male,N39,Urinary Tract Infection,Nephrology,Riverbend Hospital,4,13112.87,False,Private Insurance
+ADM000141,PAT00081,2025-11-26,2025-12-03,85,Male,I50,Heart Failure,Cardiology,North Medical Center,7,21692.67,True,Self Pay
+ADM000142,PAT00040,2025-05-31,2025-06-06,88,Female,I10,Hypertension,Cardiology,Lakeside Clinic,6,21982.99,False,Medicaid
+ADM000143,PAT00048,2025-07-02,2025-07-07,50,Female,M17,Knee Osteoarthritis,Orthopedics,Lakeside Clinic,5,21669.36,False,Self Pay
+ADM000144,PAT00011,2025-04-06,2025-04-07,55,Female,I50,Heart Failure,Cardiology,City General,1,15878.0,False,Medicaid
+ADM000145,PAT00092,2025-06-14,2025-06-21,65,Female,M17,Knee Osteoarthritis,Orthopedics,North Medical Center,7,22247.42,False,Private Insurance
+ADM000146,PAT00082,2025-01-22,2025-01-26,11,Male,S72,Hip Fracture,Orthopedics,City General,4,20737.41,False,Self Pay
+ADM000147,PAT00078,2025-09-20,2025-09-26,26,Female,I50,Heart Failure,Cardiology,City General,6,21958.95,False,Medicaid
+ADM000148,PAT00048,2025-07-05,2025-07-07,72,Female,I50,Heart Failure,Cardiology,Lakeside Clinic,2,17026.28,False,Medicaid
+ADM000149,PAT00024,2025-07-23,2025-07-27,69,Female,I50,Heart Failure,Cardiology,Lakeside Clinic,4,19025.49,False,Medicare
+ADM000150,PAT00063,2025-05-14,2025-05-18,41,Male,M17,Knee Osteoarthritis,Orthopedics,City General,4,21245.97,False,Medicare
+ADM000151,PAT00041,2025-03-30,2025-04-06,42,Female,S72,Hip Fracture,Orthopedics,City General,7,21555.49,False,Private Insurance
+ADM000152,PAT00066,2025-03-22,2025-03-25,10,Male,M17,Knee Osteoarthritis,Orthopedics,City General,3,20417.87,False,Medicaid
+ADM000153,PAT00071,2025-09-10,2025-09-18,59,Male,K35,Appendicitis,General Surgery,City General,8,16268.35,True,Self Pay
+ADM000154,PAT00041,2025-09-27,2025-09-29,65,Male,S72,Hip Fracture,Orthopedics,Lakeside Clinic,2,17870.49,False,Private Insurance
+ADM000155,PAT00008,2025-10-10,2025-10-13,45,Male,J18,Pneumonia,Pulmonology,North Medical Center,3,12484.27,False,Medicaid
+ADM000156,PAT00011,2025-12-30,2026-01-05,95,Female,I50,Heart Failure,Cardiology,North Medical Center,6,20158.81,False,Private Insurance
+ADM000157,PAT00075,2025-11-17,2025-11-20,78,Male,J18,Pneumonia,Pulmonology,North Medical Center,3,10843.45,False,Private Insurance
+ADM000158,PAT00027,2025-01-15,2025-01-26,78,Female,I10,Hypertension,Cardiology,City General,11,27414.31,False,Private Insurance
+ADM000159,PAT00089,2025-09-05,2025-09-10,91,Male,M17,Knee Osteoarthritis,Orthopedics,North Medical Center,5,21031.46,False,Self Pay
+ADM000160,PAT00045,2025-04-15,2025-04-19,64,Female,S72,Hip Fracture,Orthopedics,North Medical Center,4,21295.39,False,Medicare
+ADM000161,PAT00038,2025-05-04,2025-05-06,58,Female,I50,Heart Failure,Cardiology,Lakeside Clinic,2,15290.29,False,Medicaid
+ADM000162,PAT00060,2025-10-23,2025-10-27,42,Female,I50,Heart Failure,Cardiology,Riverbend Hospital,4,18401.83,False,Medicare
+ADM000163,PAT00037,2025-09-16,2025-09-18,58,Female,N39,Urinary Tract Infection,Nephrology,Lakeside Clinic,2,9730.67,False,Medicare
+ADM000164,PAT00006,2025-08-09,2025-08-15,66,Female,E11,Type 2 Diabetes,Endocrinology,City General,6,13662.24,False,Medicaid
+ADM000165,PAT00080,2025-10-11,2025-10-15,74,Male,I50,Heart Failure,Cardiology,North Medical Center,4,18440.85,False,Self Pay
+ADM000166,PAT00052,2025-06-23,2025-06-25,48,Male,I50,Heart Failure,Cardiology,City General,2,16135.75,True,Private Insurance
+ADM000167,PAT00079,2025-09-23,2025-09-24,62,Female,S72,Hip Fracture,Orthopedics,North Medical Center,1,17168.34,False,Private Insurance
+ADM000168,PAT00003,2025-09-17,2025-09-23,33,Female,I50,Heart Failure,Cardiology,Riverbend Hospital,6,21101.53,False,Self Pay
+ADM000169,PAT00100,2025-12-19,2025-12-21,35,Male,M17,Knee Osteoarthritis,Orthopedics,City General,2,18436.03,False,Medicaid
+ADM000170,PAT00025,2025-03-17,2025-03-22,41,Male,N39,Urinary Tract Infection,Nephrology,Lakeside Clinic,5,14191.32,False,Medicaid
+ADM000171,PAT00095,2025-12-20,2025-12-26,77,Male,N39,Urinary Tract Infection,Nephrology,North Medical Center,6,14978.31,False,Private Insurance
+ADM000172,PAT00070,2025-09-27,2025-09-28,90,Female,S72,Hip Fracture,Orthopedics,Riverbend Hospital,1,17533.98,False,Medicaid
+ADM000173,PAT00037,2025-05-23,2025-05-25,49,Male,K35,Appendicitis,General Surgery,Lakeside Clinic,2,10851.89,False,Private Insurance
+ADM000174,PAT00045,2025-05-28,2025-06-05,75,Male,M17,Knee Osteoarthritis,Orthopedics,Riverbend Hospital,8,24690.36,True,Medicare
+ADM000175,PAT00035,2025-08-15,2025-08-17,27,Female,I50,Heart Failure,Cardiology,North Medical Center,2,16698.28,True,Medicaid
+ADM000176,PAT00053,2025-01-26,2025-01-29,33,Female,K35,Appendicitis,General Surgery,Lakeside Clinic,3,10936.05,True,Medicaid
+ADM000177,PAT00061,2025-10-09,2025-10-15,53,Female,I10,Hypertension,Cardiology,North Medical Center,6,21995.18,False,Private Insurance
+ADM000178,PAT00069,2025-05-27,2025-05-28,20,Male,I50,Heart Failure,Cardiology,North Medical Center,1,15319.84,False,Medicaid
+ADM000179,PAT00038,2025-07-23,2025-07-28,42,Male,I10,Hypertension,Cardiology,City General,5,21240.59,False,Medicare
+ADM000180,PAT00018,2025-05-26,2025-05-27,63,Female,I50,Heart Failure,Cardiology,Riverbend Hospital,1,16297.97,False,Medicare
+ADM000181,PAT00044,2025-03-25,2025-03-29,26,Female,I50,Heart Failure,Cardiology,North Medical Center,4,18227.68,False,Self Pay
+ADM000182,PAT00062,2025-09-21,2025-09-24,72,Female,N39,Urinary Tract Infection,Nephrology,North Medical Center,3,11492.29,True,Self Pay
+ADM000183,PAT00002,2025-08-17,2025-08-22,5,Female,K35,Appendicitis,General Surgery,Riverbend Hospital,5,13153.55,False,Medicare
+ADM000184,PAT00091,2025-08-27,2025-08-30,74,Female,E11,Type 2 Diabetes,Endocrinology,City General,3,12296.29,False,Private Insurance
+ADM000185,PAT00078,2025-11-11,2025-11-17,95,Female,I50,Heart Failure,Cardiology,Lakeside Clinic,6,20305.23,False,Self Pay
+ADM000186,PAT00068,2025-05-07,2025-05-10,30,Female,K35,Appendicitis,General Surgery,City General,3,12240.7,False,Medicare
+ADM000187,PAT00067,2025-10-08,2025-10-14,47,Female,I10,Hypertension,Cardiology,City General,6,20005.04,False,Self Pay
+ADM000188,PAT00073,2025-09-19,2025-09-23,57,Male,E11,Type 2 Diabetes,Endocrinology,Lakeside Clinic,4,11153.07,False,Private Insurance
+ADM000189,PAT00055,2025-07-22,2025-07-26,56,Female,I10,Hypertension,Cardiology,City General,4,16743.34,False,Medicare
+ADM000190,PAT00094,2025-08-30,2025-09-07,59,Female,E11,Type 2 Diabetes,Endocrinology,Riverbend Hospital,8,18753.08,False,Self Pay
+ADM000191,PAT00084,2025-07-13,2025-07-14,76,Female,S72,Hip Fracture,Orthopedics,City General,1,17708.03,False,Self Pay
+ADM000192,PAT00093,2025-04-25,2025-05-02,26,Female,J18,Pneumonia,Pulmonology,Lakeside Clinic,7,18105.56,False,Medicaid
+ADM000193,PAT00005,2025-06-27,2025-07-03,65,Female,S72,Hip Fracture,Orthopedics,City General,6,24831.98,False,Medicare
+ADM000194,PAT00095,2025-11-01,2025-11-09,60,Male,E11,Type 2 Diabetes,Endocrinology,Lakeside Clinic,8,16898.38,False,Medicaid
+ADM000195,PAT00041,2025-03-13,2025-03-15,54,Female,I10,Hypertension,Cardiology,North Medical Center,2,17468.29,False,Medicaid
+ADM000196,PAT00023,2025-07-31,2025-08-04,61,Female,K35,Appendicitis,General Surgery,Lakeside Clinic,4,14694.69,True,Private Insurance
+ADM000197,PAT00097,2025-09-26,2025-09-29,73,Female,N39,Urinary Tract Infection,Nephrology,North Medical Center,3,10411.04,False,Private Insurance
+ADM000198,PAT00018,2025-08-26,2025-09-03,41,Female,J18,Pneumonia,Pulmonology,North Medical Center,8,19608.41,False,Private Insurance
+ADM000199,PAT00035,2025-08-19,2025-08-24,47,Female,E11,Type 2 Diabetes,Endocrinology,City General,5,13779.3,False,Medicaid
+ADM000200,PAT00028,2025-09-03,2025-09-09,95,Male,K35,Appendicitis,General Surgery,City General,6,14373.29,False,Self Pay
