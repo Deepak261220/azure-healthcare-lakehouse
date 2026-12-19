@@ -18,7 +18,7 @@ Sample CSV / public data
 
 ## Status
 Scaffold ready to run. No Azure subscription has been created for this yet.
-Boss already used the Azure free trial in India (one free account per person),
+Dharma already used the Azure free trial in India (one free account per person),
 so the plan is pay-as-you-go with a $10 budget alert - see `docs/setup-checklist.md`.
 
 ## Build order
